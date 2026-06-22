@@ -70,6 +70,7 @@ This is inspired from the content provided on https://www.climatechange.ai/.
 
 ### Paper
 - [Research paper on climate change and AI](https://arxiv.org/pdf/1906.05433.pdf)
+- [PCA-OS: A Planetary Climate Adaptation Operating System (KDD 2026 Blue Sky Ideas Track)](https://chaoyue0307.github.io/PCA-OS/) - Reframes climate adaptation as a continual learning and decision loop over an intervention-aware global causal knowledge graph, with versioned, auditable adaptation interventions and robust, equity-constrained decision portfolios.
 
 ### Blog
 
